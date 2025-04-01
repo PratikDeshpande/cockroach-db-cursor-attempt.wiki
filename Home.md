@@ -33,7 +33,22 @@ This can be resolved with further prompting but I am assuming that there may be 
 
 <img width="1110" alt="image" src="https://github.com/user-attachments/assets/3e77c598-11b3-4682-a93c-291ccc4fcd91" />
 
-
+```
+I've implemented a basic distributed transactional database based on the CockroachDB paper. Here's a summary of the components:
+Storage Layer (internal/storage/):
+engine.go: Defines the storage engine interface
+mvcc.go: Implements Multi-Version Concurrency Control
+memory.go: A simple in-memory storage engine implementation
+Transaction Layer (internal/transaction/):
+transaction.go: Implements distributed transaction management with two-phase commit
+Distribution Layer (internal/distribution/):
+node.go: Implements node membership and Raft consensus protocol
+SQL Layer (internal/sql/):
+parser.go: Basic SQL parser for handling simple SQL operations
+executor.go: SQL execution engine
+Server (cmd/server/):
+main.go: HTTP server that ties everything together
+```
 
 
 
