@@ -1,0 +1,25 @@
+### Objectives
+
+Testing an experimental approach to customized user directed practical education by using AI assisted tools.
+
+Can you understand the contents of a research paper by asking AI agents to implement concepts described in the paper?
+
+
+### Goal: Learn Golang, CockroachDB Internals, and Distributed Database Design
+
+
+In this project, I will upload the CockroachDB paper pdf and ask Cursor (auto selecting the agent) to build a working implementation of the concepts described in the paper.
+
+I have zero experience with Golang and minimal professional experience with systems programming.
+
+
+### Limitations:
+
+When I have used cursor to build projects with technologies that I do have professional experience with, I find that it (auto selected agent) often picks approaches that might be outdated or uses workflows that are deprecated (ie create-react-app) with dependency conflicts. 
+This can be resolved with further prompting but I am assuming that there may be similar blindspots here.
+
+### Prompt for initialization:
+
+
+<img width="371" alt="image" src="https://github.com/user-attachments/assets/3915808f-aac4-4b14-a37b-2615afabf6dd" />
+
